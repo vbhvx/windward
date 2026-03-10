@@ -1,0 +1,162 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Vite
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.vercel
+.env*
+
+# taste-skill workspace
+.taste-skill/
+
+# Design asset kit: only the files the pages load are tracked; the rest stays local.
+/frontend/public/assets/**
+!/frontend/public/assets/**/
+!/frontend/public/assets/backgrounds/backgrounds.css
+!/frontend/public/assets/backgrounds/backgrounds.js
+!/frontend/public/assets/icons/icon.css
+!/frontend/public/assets/layout/layout.css
+!/frontend/public/assets/moments/lib.js
+!/frontend/public/assets/moments/liquid-type/moment.js
+!/frontend/public/assets/moments/moments.js
+!/frontend/public/assets/moments/word-highlight/moment.css
+!/frontend/public/assets/moments/word-highlight/moment.js
+!/frontend/public/assets/motion/motion.css
+!/frontend/public/assets/motion/motion.js
+!/frontend/public/assets/pages.css
+!/frontend/public/assets/system.css
+!/frontend/public/assets/system.js
+!/frontend/public/assets/ui/base.css
+!/frontend/public/assets/ui/cards.css
+!/frontend/public/assets/ui/checklist/fragment.css
+!/frontend/public/assets/ui/checklist/fragment.js
+!/frontend/public/assets/ui/doc/fragment.css
+!/frontend/public/assets/ui/notify/fragment.css
+!/frontend/public/assets/ui/notify/fragment.js
+!/frontend/public/assets/ui/search/fragment.css
+!/frontend/public/assets/ui/search/fragment.js
+!/frontend/public/assets/ui/toggles/fragment.css
+!/frontend/public/assets/ui/toggles/fragment.js
+!/frontend/public/assets/ui/ui.js
+!/frontend/public/assets/ui/window/fragment.css
+!/frontend/public/assets/ui/window/fragment.js
+
+# Additional ignore rules (env, media, OS, caches, build)
+# Operating System
+.AppleDouble
+.LSOverride
+Desktop.ini
+
+# Environment & secrets
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Images & media
+imgs/
+images/
+img/
+shots/
+screenshots/
+media/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.ico
+*.bmp
+*.tiff
+*.avif
+*.mp4
+*.mov
+*.avi
+*.webm
+*.mp3
+*.wav
+
+# Dependencies
+.pnp
+.pnp.*
+
+# Build & runtime outputs
+.next/
+out/
+.turbo/
+.vercel/
+.cache/
+.vitest/
+coverage/
+*.tsbuildinfo
+target/
+
+# Python
+.ruff_cache/
+.mypy_cache/
+
+# Local databases, caches, tool workspaces & logs
+.pgdata/
+.clerk/
+.tmp/
+tmp/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+pnpm-debug.log*
+
+# Editors
+*~
